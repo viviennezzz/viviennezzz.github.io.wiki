@@ -1,5 +1,3 @@
-Welcome to the viviennezzz.github.io wiki!
-
 CIT 231 Final Project and Presentation Guidelines
 
 As a final project for CIT231, you will produce a Website combining what you have learned about HTML, CSS, forms and Javascript. Each person will present their final project to the class during the time scheduled for the final exam. 
